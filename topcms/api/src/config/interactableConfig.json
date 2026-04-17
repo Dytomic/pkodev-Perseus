@@ -1,0 +1,9 @@
+{
+  "rates": {
+    "solo": 9,
+    "party": 6,
+    "drop": 2,
+    "ship": 3000,
+    "fairy": 3
+  }
+}

@@ -1,0 +1,35 @@
+.login-form {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.cta {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+}
+
+.sign-up-cta {
+  font-size: 12px;
+}
+
+.forgot-password {
+  font-size: 12px;
+}
+
+.login-btn {
+  margin-top: 15px;
+}
+
+.small-action-group {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  justify-content: space-between;
+}
+
+.card {
+  width: 360px;
+}
