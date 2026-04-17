@@ -1,0 +1,54 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+src-tauri/state/*
+node_modules
+src-tauri/test_artifacts/*
+test.gltf
+src-tauri/exports
+src-tauri/imports
+state/*
+
+top-client
+client-src
+game-client
+effect-editor-src
+server-source
+
+# Skill binaries
+*.skill
+
+# Claude settings (personal preferences)
+.claude/settings.local.json
+
+# OpenCode plans (session-specific)
+.opencode/plan/
+
+# Python cache
+__pycache__/
+*.pyc
+
+
+unity-export
